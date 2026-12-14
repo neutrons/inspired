@@ -40,12 +40,12 @@ method = "git"
 default-tag = "0.2.0"
 
 [tool.versioningit.next-version]
-method = "smallest"
+method = "minor"
 
 [tool.versioningit.format]
-distance = "{next_version}.dev{distance}"
+distance = "{next_version}.dev{committer_date:%Y%m%d%H%M%S}"
 dirty = "{version}"
-distance-dirty = "{next_version}.dev{distance}"
+distance-dirty = "{next_version}.dev{committer_date:%Y%m%d%H%M%S}"
 
 [tool.versioningit.write]
 file = "src/inspired/_version.py"
